@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner-20261201.jpg" alt="Now Citizens: citizenship by descent. Your second passport is closer than you think. Stamps for Italy, Ireland and Canada." width="100%">
+  <img src="assets/banner-20261201b.jpg" alt="Now Citizens: citizenship by descent. Your second passport is closer than you think. Stamps for Italy, Ireland and Canada." width="100%">
   <img src="assets/tagline.svg" alt="Citizenship by descent, traced and proven. Italian, Irish and Canadian. Offices in Ireland and the USA." width="80%">
 </div>
 
